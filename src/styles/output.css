@@ -168,8 +168,23 @@
   }
 }
 @layer utilities {
+  .absolute {
+    position: absolute;
+  }
   .relative {
     position: relative;
+  }
+  .top-\[5px\] {
+    top: 5px;
+  }
+  .right-0 {
+    right: calc(var(--spacing) * 0);
+  }
+  .right-\[0\] {
+    right: 0;
+  }
+  .right-\[0px\] {
+    right: 0px;
   }
   .container {
     width: 100%;
@@ -222,6 +237,9 @@
   .table {
     display: table;
   }
+  .h-\[40px\] {
+    height: 40px;
+  }
   .h-full {
     height: 100%;
   }
@@ -230,6 +248,9 @@
   }
   .w-100 {
     width: calc(var(--spacing) * 100);
+  }
+  .w-\[40px\] {
+    width: 40px;
   }
   .w-full {
     width: 100%;
@@ -266,6 +287,9 @@
   }
   .rounded-\[40px\] {
     border-radius: 40px;
+  }
+  .rounded-\[50\%\] {
+    border-radius: 50%;
   }
   .rounded-lg {
     border-radius: var(--radius-lg);
@@ -365,6 +389,12 @@
   .pl-\[20px\] {
     padding-left: 20px;
   }
+  .pl-\[45px\] {
+    padding-left: 45px;
+  }
+  .text-center {
+    text-align: center;
+  }
   .align-middle {
     vertical-align: middle;
   }
@@ -374,12 +404,22 @@
   .text-\[17px\] {
     font-size: 17px;
   }
+  .text-\[22px\] {
+    font-size: 22px;
+  }
+  .leading-\[40px\] {
+    --tw-leading: 40px;
+    line-height: 40px;
+  }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
   }
   .text-\[\#002\] {
     color: #002;
+  }
+  .text-\[\#555\] {
+    color: #555;
   }
   .text-\[\#002765\] {
     color: #002765;
@@ -473,6 +513,18 @@
       border-radius: 50%;
     }
   }
+  .before\:bg-\[\#edeef0\] {
+    &::before {
+      content: var(--tw-content);
+      background-color: #edeef0;
+    }
+  }
+  .before\:bg-\[url\(\'images\/unchecked\.png\'\)\] {
+    &::before {
+      content: var(--tw-content);
+      background-image: url('images/unchecked.png');
+    }
+  }
   .before\:bg-\[url\(\)\] {
     &::before {
       content: var(--tw-content);
@@ -546,6 +598,300 @@
       content: none;
     }
   }
+  .hover\:bg-\[\#edeef0\] {
+    &:hover {
+      @media (hover: hover) {
+        background-color: #edeef0;
+      }
+    }
+  }
+  .\[\&_li\]\:relative {
+    & li {
+      position: relative;
+    }
+  }
+  .\[\&_li\]\:cursor-pointer {
+    & li {
+      cursor: pointer;
+    }
+  }
+  .\[\&_li\]\:py-\[12px\] {
+    & li {
+      padding-block: 12px;
+    }
+  }
+  .\[\&_li\]\:pr-\[50px\] {
+    & li {
+      padding-right: 50px;
+    }
+  }
+  .\[\&_li\]\:pl-\[45px\] {
+    & li {
+      padding-left: 45px;
+    }
+  }
+  .\[\&_li\]\:text-\[17px\] {
+    & li {
+      font-size: 17px;
+    }
+  }
+  .\[\&_li\]\:select-none {
+    & li {
+      -webkit-user-select: none;
+      user-select: none;
+    }
+  }
+  .\[\&_li\&_span\]\:absolute {
+    & li& span {
+      position: absolute;
+    }
+  }
+  .\[\&_li\,\&_span\]\:absolute {
+    & li,& span {
+      position: absolute;
+    }
+  }
+  .\[\&_li\,\&_span\]\:top-\[0px\] {
+    & li,& span {
+      top: 0px;
+    }
+  }
+  .\[\&_li\,\&_span\]\:top-\[5px\] {
+    & li,& span {
+      top: 5px;
+    }
+  }
+  .\[\&_li\,\&_span\]\:right-0 {
+    & li,& span {
+      right: calc(var(--spacing) * 0);
+    }
+  }
+  .\[\&_li\,\&_span\]\:right-\[0px\] {
+    & li,& span {
+      right: 0px;
+    }
+  }
+  .\[\&_li\,\&_span\]\:h-\[40px\] {
+    & li,& span {
+      height: 40px;
+    }
+  }
+  .\[\&_li\,\&_span\]\:w-\[40px\] {
+    & li,& span {
+      width: 40px;
+    }
+  }
+  .\[\&_li\,\&_span\]\:text-center {
+    & li,& span {
+      text-align: center;
+    }
+  }
+  .\[\&_li\,\&_span\]\:text-\[22px\] {
+    & li,& span {
+      font-size: 22px;
+    }
+  }
+  .\[\&_li\,\&_span\]\:leading-\[40px\] {
+    & li,& span {
+      --tw-leading: 40px;
+      line-height: 40px;
+    }
+  }
+  .\[\&_li\,\&_span\]\:text-\[\#555\] {
+    & li,& span {
+      color: #555;
+    }
+  }
+  .\[\&_li\.checked\]\:text-\[\#555\] {
+    & li.checked {
+      color: #555;
+    }
+  }
+  .\[\&_li\.checked\]\:line-through {
+    & li.checked {
+      text-decoration-line: line-through;
+    }
+  }
+  .\[\&_li\.checked\:\:before\]\:bg-\[url\(\'\/src\/images\/checked\.png\'\)\] {
+    & li.checked::before {
+      background-image: url('/src/images/checked.png');
+    }
+  }
+  .\[\&_li\.checked\:\:before\]\:bg-\[url\(\'images\/checked\.png\'\)\] {
+    & li.checked::before {
+      background-image: url('images/checked.png');
+    }
+  }
+  .\[\&_li\.checked\:\:before\]\:bg-\[url\(\'src\/images\/checked\.png\'\)\] {
+    & li.checked::before {
+      background-image: url('src/images/checked.png');
+    }
+  }
+  .\[\&_li\:\:before\]\:absolute {
+    & li::before {
+      position: absolute;
+    }
+  }
+  .\[\&_li\:\:before\]\:top-\[12px\] {
+    & li::before {
+      top: 12px;
+    }
+  }
+  .\[\&_li\:\:before\]\:left-\[8px\] {
+    & li::before {
+      left: 8px;
+    }
+  }
+  .\[\&_li\:\:before\]\:h-\[28px\] {
+    & li::before {
+      height: 28px;
+    }
+  }
+  .\[\&_li\:\:before\]\:w-\[28px\] {
+    & li::before {
+      width: 28px;
+    }
+  }
+  .\[\&_li\:\:before\]\:rounded-\[50\%\] {
+    & li::before {
+      border-radius: 50%;
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'\/src\/images\/ci--radio\'\)\] {
+    & li::before {
+      background-image: url('/src/images/ci--radio');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'\/src\/images\/ci--radio-unchecked\.png\'\)\] {
+    & li::before {
+      background-image: url('/src/images/ci--radio-unchecked.png');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'\/src\/images\/ci--radio-unchecked\.svg\'\)\] {
+    & li::before {
+      background-image: url('/src/images/ci--radio-unchecked.svg');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'\/src\/images\/ci--radio-uncheckedun\.svg\'\)\] {
+    & li::before {
+      background-image: url('/src/images/ci--radio-uncheckedun.svg');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'\/src\/images\/ci-radio-unchecked\.svg\'\)\] {
+    & li::before {
+      background-image: url('/src/images/ci-radio-unchecked.svg');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'\/src\/images\/svg\'\)\] {
+    & li::before {
+      background-image: url('/src/images/svg');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'\/src\/images\/unchecked\.png\'\)\] {
+    & li::before {
+      background-image: url('/src/images/unchecked.png');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'\/src\/images\/unchecked\.svg\'\)\] {
+    & li::before {
+      background-image: url('/src/images/unchecked.svg');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-\[url\(\'images\/unchecked\.png\'\)\] {
+    & li::before {
+      background-image: url('images/unchecked.png');
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-cover {
+    & li::before {
+      background-size: cover;
+    }
+  }
+  .\[\&_li\:\:before\]\:bg-center {
+    & li::before {
+      background-position: center;
+    }
+  }
+  .\[\&_li\:\:before\]\:content-\[\'\'\] {
+    & li::before {
+      --tw-content: '';
+      content: var(--tw-content);
+    }
+  }
+  .\[\&_span\]\:absolute {
+    & span {
+      position: absolute;
+    }
+  }
+  .\[\&_span\]\:top-\[5px\] {
+    & span {
+      top: 5px;
+    }
+  }
+  .\[\&_span\]\:right-0 {
+    & span {
+      right: calc(var(--spacing) * 0);
+    }
+  }
+  .\[\&_span\]\:h-\[40px\] {
+    & span {
+      height: 40px;
+    }
+  }
+  .\[\&_span\]\:w-\[40px\] {
+    & span {
+      width: 40px;
+    }
+  }
+  .\[\&_span\]\:text-center {
+    & span {
+      text-align: center;
+    }
+  }
+  .\[\&_span\]\:text-\[22px\] {
+    & span {
+      font-size: 22px;
+    }
+  }
+  .\[\&_span\]\:leading-\[40px\] {
+    & span {
+      --tw-leading: 40px;
+      line-height: 40px;
+    }
+  }
+  .\[\&_span\]\:text-\[\#555\] {
+    & span {
+      color: #555;
+    }
+  }
+  .\[\&\&_span\]\:top-\[5px\] {
+    && span {
+      top: 5px;
+    }
+  }
+  .\[\&\.checked\]\:text-\[\#555\] {
+    &.checked {
+      color: #555;
+    }
+  }
+  .\[\&\.checked\]\:line-through {
+    &.checked {
+      text-decoration-line: line-through;
+    }
+  }
+  .\[\&\.checked\]\:before\:bg-\[url\(\'images\/checked\.png\'\)\] {
+    &.checked {
+      &::before {
+        content: var(--tw-content);
+        background-image: url('images/checked.png');
+      }
+    }
+  }
+  .\[\&li\&_span\]\:absolute {
+    &li& span {
+      position: absolute;
+    }
+  }
 }
 @property --tw-border-style {
   syntax: "*";
@@ -593,6 +939,10 @@
   syntax: "<length-percentage>";
   inherits: false;
   initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
 }
 @property --tw-font-weight {
   syntax: "*";
@@ -701,6 +1051,7 @@
       --tw-gradient-from-position: 0%;
       --tw-gradient-via-position: 50%;
       --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
       --tw-font-weight: initial;
       --tw-shadow: 0 0 #0000;
       --tw-shadow-color: initial;
