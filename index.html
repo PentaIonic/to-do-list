@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./src/styles/output.css">
+
+    <title>Project C | To-Do List</title>
+</head>
+<body class="m-0 p-0 box-border">
+    <div name="container" class="w-full min-h-screen bg-linear-to-r from-blue-500 to-purple-500 p-[10px]">
+        <div name="todo-app" class="w-full max-w-lg bg-white mt-[100px] mx-auto mb-[20px] pt-[40px] px-[30px] pb-[70px] rounded-[10px]">
+            <h2 class="text-[#002765] font-bold flex align-middle mb-[20px]">To-Do List</h2>
+            <div name="row" class="flex align-center justify-between bg-[#edeef0] rounded-[30px] pl-[20px] mb-[25px]">
+                <input type="text" name="" id="input-box" placeholder="Add a new task..." class="flex-[1] border-none outline-none bg-transparent p-[10px]">
+                <button class="border-none outline-none py-[16px] px-[50px] bg-[#ff5945] text-[#fff] text-[16px] cursor-pointer rounded-[40px]">Add</button>
+            </div>
+            <ul id="list-container" class="list-none text-[17px] py-[12px] pl-[8px] pr-[50px] select-none cursor-pointer relative before:content-[''] before:absolute before:h-[28px] before:w-[28px] before:rounded-[50%] before:bg-[url(./src/images/ci-radio-unchecked.svg)] before:bg-cover before:bg-center before:top-[12px] before:left-[8px]">
+                <li class="list-none text-[17px] py-[12px] pl-[8px] pr-[50px] select-none cursor-pointer relative before:content-[''] before:absolute before:h-[28px] before:w-[28px] before:rounded-[50%] before:bg-[url(/src/images/ci-radio-unchecked.svg)] before:bg-cover before:bg-center before:top-[12px] before:left-[8px]">Task 1</li>
+                <li class="list-none text-[17px] py-[12px] pl-[8px] pr-[50px] select-none cursor-pointer relative before:content-[''] before:absolute before:h-[28px] before:w-[28px] before:rounded-[50%] before:bg-[url(/src/images/ci-radio-unchecked.svg)] before:bg-cover before:bg-center before:top-[12px] before:left-[8px]">Task 2</li>
+                <li class="list-none text-[17px] py-[12px] pl-[8px] pr-[50px] select-none cursor-pointer relative before:content-[''] before:absolute before:h-[28px] before:w-[28px] before:rounded-[50%] before:bg-[url(/src/images/ci-radio-unchecked.svg)] before:bg-cover before:bg-center before:top-[12px] before:left-[8px]">Task 3</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
